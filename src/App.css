@@ -1,0 +1,156 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0px;
+}
+#root {
+  display: flex;
+  height: 100%;
+}
+
+.app {
+  height: 100%;
+  flex: 1;
+  overflow: hidden;
+}
+
+.app-container {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-container {
+  display: flex;
+  flex: 1;
+  height: 100%;
+  position: relative;
+}
+
+aside.sidebar {
+  width: 100px;
+  display: flex;
+  flex-direction: column;
+}
+.sidebar-menu {
+  flex: 1;
+  position: relative;
+}
+
+.page {
+  flex: 1;
+  position: relative;
+}
+
+.page-contents {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: lightgray;
+  display: flex;
+  flex-direction: column;
+}
+
+.breadcrumbs {
+  border-bottom: 1px solid lightslategray;
+  display: flex;
+  padding: 7px 10px;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: lightgray;
+  z-index: 5000;
+  gap: 7px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+
+.page-section {
+  background: lightgray;
+  width: 100%;
+  overflow-y: auto;
+  flex: 1;
+}
+
+/* CSS Fluff */
+* {
+  font-family: Lato, "Helvetica Neue", Arial, Helvetica, sans-serif;
+}
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2d3e50;
+  color: white;
+  padding: 10px 20px;
+}
+
+.header-left h1 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.nav-links a {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-right input {
+  padding: 5px 8px;
+  border-radius: 4px;
+  border: none;
+}
+
+.sidebar {
+  background: #f5f6f8;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.sidebar-menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li {
+  margin-bottom: 10px;
+}
+
+.sidebar-menu a {
+  text-decoration: none;
+  color: #333;
+}
+
+.sidebar-menu a:hover {
+  color: #0073e6;
+}
+
+.breadcrumbs a {
+  text-decoration: none;
+  color: #0073e6;
+}
+
+.breadcrumbs span {
+  color: #555;
+}
